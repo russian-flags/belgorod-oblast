@@ -6,7 +6,7 @@ Native ESM collection of SVG city flags and city metadata for Belgorod Oblast, R
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Белгородской_области) covers 11 cities. The package includes 11 city and municipal flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) and [comparison gallery](gallery/index.html) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
@@ -14,7 +14,7 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 Belgorod has a city flag. Other entries cover municipalities. The district flags shown for Biryuch and Korocha require confirmation after reorganization. The Korocha illustration omits the regional arms mentioned in the description. Novy Oskol uses white fish following the illustration attached to decision 319.
 
-Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images and the gallery are excluded from the npm package.
+Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images are excluded from the npm package.
 
 ## Preview
 
