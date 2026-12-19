@@ -14,7 +14,7 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 Belgorod has a city flag. Other entries cover municipalities. The district flags shown for Biryuch and Korocha require confirmation after reorganization. The Korocha illustration omits the regional arms mentioned in the description. Novy Oskol uses white fish following the illustration attached to decision 319.
 
-Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images are excluded from the npm package.
+Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
 
 ## Preview
 
