@@ -6,7 +6,7 @@ Native ESM collection of SVG city flags and city metadata for Belgorod Oblast, R
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Белгородской_области) covers 11 cities. The package includes 11 city and municipal flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
@@ -14,23 +14,23 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 Belgorod has a city flag. Other entries cover municipalities. The district flags shown for Biryuch and Korocha require confirmation after reorganization. The Korocha illustration omits the regional arms mentioned in the description. Novy Oskol uses white fish following the illustration attached to decision 319.
 
-Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
+The city names in the preview link to the flag sources. The default image descriptions (`flagAlt`) are in [`src/settlements.ts`](./src/settlements.ts).
 
 ## Preview
 
 | City | Flag | slug |
 | --- | --- | --- |
-| Alekseyevka | <img src="./assets/alekseyevka/index.svg" width="120" alt="Alekseyevka"> | `alekseyevka` |
-| Belgorod | <img src="./assets/belgorod/index.svg" width="120" alt="Belgorod"> | `belgorod` |
-| Biryuch | <img src="./assets/biryuch/index.svg" width="120" alt="Biryuch"> | `biryuch` |
-| Valuyki | <img src="./assets/valuyki/index.svg" width="120" alt="Valuyki"> | `valuyki` |
-| Grayvoron | <img src="./assets/grayvoron/index.svg" width="120" alt="Grayvoron"> | `grayvoron` |
-| Gubkin | <img src="./assets/gubkin/index.svg" width="120" alt="Gubkin"> | `gubkin` |
-| Korocha | <img src="./assets/korocha/index.svg" width="120" alt="Korocha"> | `korocha` |
-| Novy Oskol | <img src="./assets/novy-oskol/index.svg" width="120" alt="Novy Oskol"> | `novy-oskol` |
-| Stary Oskol | <img src="./assets/stary-oskol/index.svg" width="120" alt="Stary Oskol"> | `stary-oskol` |
-| Stroitel | <img src="./assets/stroitel/index.svg" width="120" alt="Stroitel"> | `stroitel` |
-| Shebekino | <img src="./assets/shebekino/index.svg" width="120" alt="Shebekino"> | `shebekino` |
+| [Alekseyevka](<https://commons.wikimedia.org/wiki/File:Flag_of_Alexeyevsky_rayon.svg>) | <img src="./assets/alekseyevka/index.svg" width="120" alt="Alekseyevka"> | `alekseyevka` |
+| [Belgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Belgorod.svg>) | <img src="./assets/belgorod/index.svg" width="120" alt="Belgorod"> | `belgorod` |
+| [Biryuch](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnogvardeysky_rayon.svg>) | <img src="./assets/biryuch/index.svg" width="120" alt="Biryuch"> | `biryuch` |
+| [Valuyki](<https://commons.wikimedia.org/wiki/File:Flag_of_Valuysky_rayon.svg>) | <img src="./assets/valuyki/index.svg" width="120" alt="Valuyki"> | `valuyki` |
+| [Grayvoron](<https://commons.wikimedia.org/wiki/File:Flag_of_Grayvoronsky_rayon_(Belgorod_oblast).svg>) | <img src="./assets/grayvoron/index.svg" width="120" alt="Grayvoron"> | `grayvoron` |
+| [Gubkin](<https://commons.wikimedia.org/wiki/File:Flag_of_Gubkin_(Belgorod_oblast).svg>) | <img src="./assets/gubkin/index.svg" width="120" alt="Gubkin"> | `gubkin` |
+| [Korocha](<https://commons.wikimedia.org/wiki/File:Флаг_муниципального_района_«Корочанский_район».svg>) | <img src="./assets/korocha/index.svg" width="120" alt="Korocha"> | `korocha` |
+| [Novy Oskol](<https://www.vexillographia.ru/russia/subjects/towns/novoskol.htm>) | <img src="./assets/novy-oskol/index.svg" width="120" alt="Novy Oskol"> | `novy-oskol` |
+| [Stary Oskol](<https://commons.wikimedia.org/wiki/File:Flag_of_Stary_Oskol_(Belgorod_oblast).png>) | <img src="./assets/stary-oskol/index.svg" width="120" alt="Stary Oskol"> | `stary-oskol` |
+| [Stroitel](<https://commons.wikimedia.org/wiki/File:Flag_of_Yakovlevsky_rayon.svg>) | <img src="./assets/stroitel/index.svg" width="120" alt="Stroitel"> | `stroitel` |
+| [Shebekino](<https://commons.wikimedia.org/wiki/File:Flag_of_Shebekino.svg>) | <img src="./assets/shebekino/index.svg" width="120" alt="Shebekino"> | `shebekino` |
 
 ## Features
 
@@ -65,6 +65,7 @@ console.log(settlements[0]);
 //   "code": "ALEKSEYEVKA",
 //   "nameRu": "Алексеевка",
 //   "nameEn": "Alekseyevka",
+//   "flagAlt": "Флаг: Алексеевский муниципальный округ",
 //   "aliases": [
 //     "Alekseevka"
 //   ]
@@ -160,7 +161,7 @@ Unknown values are ignored and do not throw.
 
 | Export | Description |
 | --- | --- |
-| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Array of all available slugs. |
 | `normalizeSettlementInput(input)` | Normalizes user input before lookup. |
 | `resolveSettlementSlug(input)` | Returns a slug by slug, code, name, or alias. |

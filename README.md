@@ -6,7 +6,7 @@ ESM-коллекция SVG-флагов городов Белгородской 
 
 В [списке городов](https://ru.wikipedia.org/wiki/Города_Белгородской_области) Белгородской области 11 городов. В пакет вошли 11 флагов городов и муниципальных образований. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
@@ -14,23 +14,23 @@ ESM-коллекция SVG-флагов городов Белгородской 
 
 Для Белгорода указан городской флаг. Остальные позиции связаны с муниципальными образованиями. Для Бирюча и Корочи показаны районные флаги, их статус после преобразований требует уточнения. У Корочи на опубликованном изображении нет упомянутого в описании герба области. У Нового Оскола рыбы белые по рисунку из приложения к решению № 319.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 ## Превью
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Алексеевка | <img src="./assets/alekseyevka/index.svg" width="120" alt="Алексеевка"> | `alekseyevka` |
-| Белгород | <img src="./assets/belgorod/index.svg" width="120" alt="Белгород"> | `belgorod` |
-| Бирюч | <img src="./assets/biryuch/index.svg" width="120" alt="Бирюч"> | `biryuch` |
-| Валуйки | <img src="./assets/valuyki/index.svg" width="120" alt="Валуйки"> | `valuyki` |
-| Грайворон | <img src="./assets/grayvoron/index.svg" width="120" alt="Грайворон"> | `grayvoron` |
-| Губкин | <img src="./assets/gubkin/index.svg" width="120" alt="Губкин"> | `gubkin` |
-| Короча | <img src="./assets/korocha/index.svg" width="120" alt="Короча"> | `korocha` |
-| Новый Оскол | <img src="./assets/novy-oskol/index.svg" width="120" alt="Новый Оскол"> | `novy-oskol` |
-| Старый Оскол | <img src="./assets/stary-oskol/index.svg" width="120" alt="Старый Оскол"> | `stary-oskol` |
-| Строитель | <img src="./assets/stroitel/index.svg" width="120" alt="Строитель"> | `stroitel` |
-| Шебекино | <img src="./assets/shebekino/index.svg" width="120" alt="Шебекино"> | `shebekino` |
+| [Алексеевка](<https://commons.wikimedia.org/wiki/File:Flag_of_Alexeyevsky_rayon.svg>) | <img src="./assets/alekseyevka/index.svg" width="120" alt="Алексеевка"> | `alekseyevka` |
+| [Белгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Belgorod.svg>) | <img src="./assets/belgorod/index.svg" width="120" alt="Белгород"> | `belgorod` |
+| [Бирюч](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnogvardeysky_rayon.svg>) | <img src="./assets/biryuch/index.svg" width="120" alt="Бирюч"> | `biryuch` |
+| [Валуйки](<https://commons.wikimedia.org/wiki/File:Flag_of_Valuysky_rayon.svg>) | <img src="./assets/valuyki/index.svg" width="120" alt="Валуйки"> | `valuyki` |
+| [Грайворон](<https://commons.wikimedia.org/wiki/File:Flag_of_Grayvoronsky_rayon_(Belgorod_oblast).svg>) | <img src="./assets/grayvoron/index.svg" width="120" alt="Грайворон"> | `grayvoron` |
+| [Губкин](<https://commons.wikimedia.org/wiki/File:Flag_of_Gubkin_(Belgorod_oblast).svg>) | <img src="./assets/gubkin/index.svg" width="120" alt="Губкин"> | `gubkin` |
+| [Короча](<https://commons.wikimedia.org/wiki/File:Флаг_муниципального_района_«Корочанский_район».svg>) | <img src="./assets/korocha/index.svg" width="120" alt="Короча"> | `korocha` |
+| [Новый Оскол](<https://www.vexillographia.ru/russia/subjects/towns/novoskol.htm>) | <img src="./assets/novy-oskol/index.svg" width="120" alt="Новый Оскол"> | `novy-oskol` |
+| [Старый Оскол](<https://commons.wikimedia.org/wiki/File:Flag_of_Stary_Oskol_(Belgorod_oblast).png>) | <img src="./assets/stary-oskol/index.svg" width="120" alt="Старый Оскол"> | `stary-oskol` |
+| [Строитель](<https://commons.wikimedia.org/wiki/File:Flag_of_Yakovlevsky_rayon.svg>) | <img src="./assets/stroitel/index.svg" width="120" alt="Строитель"> | `stroitel` |
+| [Шебекино](<https://commons.wikimedia.org/wiki/File:Flag_of_Shebekino.svg>) | <img src="./assets/shebekino/index.svg" width="120" alt="Шебекино"> | `shebekino` |
 
 ## Возможности
 
@@ -65,6 +65,7 @@ console.log(settlements[0]);
 //   "code": "ALEKSEYEVKA",
 //   "nameRu": "Алексеевка",
 //   "nameEn": "Alekseyevka",
+//   "flagAlt": "Флаг: Алексеевский муниципальный округ",
 //   "aliases": [
 //     "Alekseevka"
 //   ]
@@ -160,7 +161,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |
