@@ -18,19 +18,19 @@ The city names in the preview link to the flag sources. The default image descri
 
 ## Preview
 
-| City | Flag | slug |
-| --- | --- | --- |
-| [Alekseyevka](<https://commons.wikimedia.org/wiki/File:Flag_of_Alexeyevsky_rayon.svg>) | <img src="./assets/alekseyevka/index.svg" width="120" alt="Alekseyevka"> | `alekseyevka` |
-| [Belgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Belgorod.svg>) | <img src="./assets/belgorod/index.svg" width="120" alt="Belgorod"> | `belgorod` |
-| [Biryuch](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnogvardeysky_rayon.svg>) | <img src="./assets/biryuch/index.svg" width="120" alt="Biryuch"> | `biryuch` |
-| [Valuyki](<https://commons.wikimedia.org/wiki/File:Flag_of_Valuysky_rayon.svg>) | <img src="./assets/valuyki/index.svg" width="120" alt="Valuyki"> | `valuyki` |
-| [Grayvoron](<https://commons.wikimedia.org/wiki/File:Flag_of_Grayvoronsky_rayon_(Belgorod_oblast).svg>) | <img src="./assets/grayvoron/index.svg" width="120" alt="Grayvoron"> | `grayvoron` |
-| [Gubkin](<https://commons.wikimedia.org/wiki/File:Flag_of_Gubkin_(Belgorod_oblast).svg>) | <img src="./assets/gubkin/index.svg" width="120" alt="Gubkin"> | `gubkin` |
-| [Korocha](<https://commons.wikimedia.org/wiki/File:Флаг_муниципального_района_«Корочанский_район».svg>) | <img src="./assets/korocha/index.svg" width="120" alt="Korocha"> | `korocha` |
-| [Novy Oskol](<https://www.vexillographia.ru/russia/subjects/towns/novoskol.htm>) | <img src="./assets/novy-oskol/index.svg" width="120" alt="Novy Oskol"> | `novy-oskol` |
-| [Stary Oskol](<https://commons.wikimedia.org/wiki/File:Flag_of_Stary_Oskol_(Belgorod_oblast).png>) | <img src="./assets/stary-oskol/index.svg" width="120" alt="Stary Oskol"> | `stary-oskol` |
-| [Stroitel](<https://commons.wikimedia.org/wiki/File:Flag_of_Yakovlevsky_rayon.svg>) | <img src="./assets/stroitel/index.svg" width="120" alt="Stroitel"> | `stroitel` |
-| [Shebekino](<https://commons.wikimedia.org/wiki/File:Flag_of_Shebekino.svg>) | <img src="./assets/shebekino/index.svg" width="120" alt="Shebekino"> | `shebekino` |
+| City | Flag | SVG size | slug |
+| --- | --- | ---: | --- |
+| [Alekseyevka](<https://commons.wikimedia.org/wiki/File:Flag_of_Alexeyevsky_rayon.svg>) | <img src="./assets/alekseyevka/index.svg" width="120" alt="Alekseyevka"> | 13.9 kB | `alekseyevka` |
+| [Belgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Belgorod.svg>) | <img src="./assets/belgorod/index.svg" width="120" alt="Belgorod"> | 37.8 kB | `belgorod` |
+| [Biryuch](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnogvardeysky_rayon.svg>) | <img src="./assets/biryuch/index.svg" width="120" alt="Biryuch"> | 8.8 kB | `biryuch` |
+| [Valuyki](<https://commons.wikimedia.org/wiki/File:Flag_of_Valuysky_rayon.svg>) | <img src="./assets/valuyki/index.svg" width="120" alt="Valuyki"> | 16.8 kB | `valuyki` |
+| [Grayvoron](<https://commons.wikimedia.org/wiki/File:Flag_of_Grayvoronsky_rayon_(Belgorod_oblast).svg>) | <img src="./assets/grayvoron/index.svg" width="120" alt="Grayvoron"> | 2.0 kB | `grayvoron` |
+| [Gubkin](<https://commons.wikimedia.org/wiki/File:Flag_of_Gubkin_(Belgorod_oblast).svg>) | <img src="./assets/gubkin/index.svg" width="120" alt="Gubkin"> | 1.1 kB | `gubkin` |
+| [Korocha](<https://commons.wikimedia.org/wiki/File:Флаг_муниципального_района_«Корочанский_район».svg>) | <img src="./assets/korocha/index.svg" width="120" alt="Korocha"> | 19.8 kB | `korocha` |
+| [Novy Oskol](<https://www.vexillographia.ru/russia/subjects/towns/novoskol.htm>) | <img src="./assets/novy-oskol/index.svg" width="120" alt="Novy Oskol"> | 27.2 kB | `novy-oskol` |
+| [Stary Oskol](<https://commons.wikimedia.org/wiki/File:Flag_of_Stary_Oskol_(Belgorod_oblast).png>) | <img src="./assets/stary-oskol/index.svg" width="120" alt="Stary Oskol"> | 19.3 kB | `stary-oskol` |
+| [Stroitel](<https://commons.wikimedia.org/wiki/File:Flag_of_Yakovlevsky_rayon.svg>) | <img src="./assets/stroitel/index.svg" width="120" alt="Stroitel"> | 16.1 kB | `stroitel` |
+| [Shebekino](<https://commons.wikimedia.org/wiki/File:Flag_of_Shebekino.svg>) | <img src="./assets/shebekino/index.svg" width="120" alt="Shebekino"> | 8.6 kB | `shebekino` |
 
 ## Features
 
