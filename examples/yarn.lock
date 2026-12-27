@@ -18,7 +18,7 @@
   integrity sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==
 
 "@russian-flags/belgorod-oblast@file:..":
-  version "0.1.0"
+  version "0.1.1"
   resolved "file:.."
 
 detect-libc@^2.0.3:

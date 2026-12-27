@@ -42,7 +42,7 @@ The city names in the preview link to the flag sources. The default image descri
 
 ## Installation
 
-After publication to npm:
+Install [the package from npm](https://www.npmjs.com/package/@russian-flags/belgorod-oblast) in your project directory.
 
 ```bash
 npm install @russian-flags/belgorod-oblast
@@ -108,10 +108,10 @@ dist/flags/<slug>.svg
 
 Default-importing an SVG returns a URL string and requires a bundler with SVG asset support, such as Vite, webpack, or Parcel. Native Node.js does not import `.svg` files as JavaScript modules; use the metadata API or a regular file path there.
 
-After publication, the package can also serve SVG files through an npm CDN:
+To display a flag in HTML, use the direct SVG URL from UNPKG.
 
 ```html
-<img src="https://unpkg.com/@russian-flags/belgorod-oblast@0.1.0/dist/flags/belgorod.svg" alt="Flag of Belgorod" />
+<img src="https://unpkg.com/@russian-flags/belgorod-oblast@0.1.1/dist/flags/belgorod.svg" alt="Flag of Belgorod" />
 ```
 
 ## City Lookup

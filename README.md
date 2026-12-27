@@ -42,7 +42,7 @@ ESM-коллекция SVG-флагов городов Белгородской 
 
 ## Установка
 
-После публикации в npm:
+Установите [пакет из npm](https://www.npmjs.com/package/@russian-flags/belgorod-oblast) в папке проекта.
 
 ```bash
 npm install @russian-flags/belgorod-oblast
@@ -108,10 +108,10 @@ dist/flags/<slug>.svg
 
 Default-импорт SVG возвращает URL-строку и требует сборщик с поддержкой SVG-ассетов, например Vite, webpack или Parcel. Нативный Node.js не импортирует `.svg` как JavaScript-модуль; для него используйте API метаданных или обычный путь к файлу.
 
-После публикации пакет также можно использовать как источник SVG через npm CDN:
+Чтобы показать флаг в HTML, укажите прямую ссылку на SVG из UNPKG.
 
 ```html
-<img src="https://unpkg.com/@russian-flags/belgorod-oblast@0.1.0/dist/flags/belgorod.svg" alt="Флаг Белгорода" />
+<img src="https://unpkg.com/@russian-flags/belgorod-oblast@0.1.1/dist/flags/belgorod.svg" alt="Флаг Белгорода" />
 ```
 
 ## Поиск города
